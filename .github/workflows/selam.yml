@@ -6,6 +6,8 @@ jobs:
   selamla:
     runs-on: ubuntu-22.04
     steps:
+    - name: Kodu indir
+      uses: actions/checkout@v7
     - name: Selam ver
       run: |
         echo "Merhaba recep bu komut ubuntuda çalıştı"
