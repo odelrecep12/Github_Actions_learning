@@ -1,0 +1,13 @@
+name: CI
+
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v7
+
+      - name: Testleri çalıştır
+        run: python3 -m unittest -v
